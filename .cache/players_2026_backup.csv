@@ -1,0 +1,222 @@
+adp,player,team,position,projection,proj_std
+1,Jahmyr Gibbs,DET,RB,337.4,60.7
+2,Bijan Robinson,ATL,RB,318.4,57.3
+3,Ja'Marr Chase,CIN,WR,275.4,49.6
+4,Puka Nacua,LAR,WR,281.3,50.6
+5,Jaxon Smith-Njigba,SEA,WR,270.8,48.7
+6,Amon-Ra St. Brown,DET,WR,261.2,47.0
+7,Christian McCaffrey,SF,RB,295.4,53.2
+8,Jonathan Taylor,IND,RB,288.7,52.0
+9,CeeDee Lamb,DAL,WR,224.3,40.4
+10,James Cook III,BUF,RB,253.9,45.7
+11,Justin Jefferson,MIN,WR,223.4,40.2
+12,Chase Brown,CIN,RB,246.7,44.4
+13,Drake London,ATL,WR,227.1,40.9
+14,Saquon Barkley,PHI,RB,243.8,43.9
+15,A.J. Brown,NE,WR,212.4,38.2
+16,De'Von Achane,MIA,RB,259.7,46.7
+17,Brock Bowers,LV,TE,195.4,35.2
+18,Nico Collins,HOU,WR,222.1,40.0
+19,Omarion Hampton,LAC,RB,247.4,44.5
+20,Derrick Henry,BAL,RB,264.8,47.7
+21,Kenneth Walker III,KC,RB,235.2,42.3
+22,Ashton Jeanty,LV,RB,237.1,42.7
+23,George Pickens,DAL,WR,219.3,39.5
+24,Chris Olave,NO,WR,214.1,38.5
+25,Trey McBride,ARI,TE,201.6,36.3
+26,Malik Nabers,NYG,WR,214.5,38.6
+27,Josh Allen,BUF,QB,372.5,67.0
+28,DeVonta Smith,PHI,WR,212.4,38.2
+29,Rashee Rice,KC,WR,219.8,39.6
+30,Zay Flowers,BAL,WR,208.7,37.6
+31,Kyren Williams,LAR,RB,234.3,42.2
+32,Tee Higgins,CIN,WR,207.1,37.3
+33,Javonte Williams,DAL,RB,231.8,41.7
+34,Breece Hall,NYJ,RB,229.4,41.3
+35,Lamar Jackson,BAL,QB,325.0,58.5
+36,Tetairoa McMillan,CAR,WR,205.6,37.0
+37,Garrett Wilson,NYJ,WR,204.1,36.7
+38,Jaylen Waddle,DEN,WR,202.8,36.5
+39,Ladd McConkey,LAC,WR,201.5,36.3
+40,Josh Jacobs,GB,RB,227.3,40.9
+41,Colston Loveland,CHI,TE,171.8,30.9
+42,Emeka Egbuka,TB,WR,200.3,36.1
+43,Jeremiyah Love,ARI,RB,225.3,40.6
+44,Drake Maye,NE,QB,320.4,57.7
+45,Travis Etienne Jr.,NO,RB,223.4,40.2
+46,Terry McLaurin,WAS,WR,199.2,35.9
+47,D'Andre Swift,CHI,RB,221.6,39.9
+48,Davante Adams,LAR,WR,198.1,35.7
+49,Joe Burrow,CIN,QB,310.9,56.0
+50,Luther Burden III,CHI,WR,197.1,35.5
+51,Tyler Warren,IND,TE,159.7,28.7
+52,Jameson Williams,DET,WR,196.1,35.3
+53,Cam Skattebo,NYG,RB,219.9,39.6
+54,Bucky Irving,TB,RB,218.4,39.3
+55,Quinshon Judkins,CLE,RB,216.9,39.0
+56,David Montgomery,HOU,RB,215.5,38.8
+57,DJ Moore,BUF,WR,195.2,35.1
+58,Christian Watson,GB,WR,194.3,35.0
+59,Jayden Daniels,WAS,QB,322.5,58.0
+60,Mike Evans,SF,WR,193.4,34.8
+61,Rome Odunze,CHI,WR,192.6,34.7
+62,Jalen Hurts,PHI,QB,320.5,57.7
+63,Bhayshul Tuten,JAC,RB,214.1,38.5
+64,Jadarian Price,SEA,RB,212.8,38.3
+65,TreVeyon Henderson,NE,RB,211.6,38.1
+66,Parker Washington,JAC,WR,191.8,34.5
+67,Caleb Williams,CHI,QB,312.8,56.3
+68,Tucker Kraft,GB,TE,147.7,26.6
+69,Marvin Harrison Jr.,ARI,WR,191.0,34.4
+70,Rhamondre Stevenson,NE,RB,210.4,37.9
+71,Justin Herbert,LAC,QB,310.1,55.8
+72,Carnell Tate,TEN,WR,190.3,34.3
+73,Jaylen Warren,PIT,RB,209.3,37.7
+74,Trevor Lawrence,JAC,QB,307.8,55.4
+75,DK Metcalf,PIT,WR,189.6,34.1
+76,Brian Thomas Jr.,JAC,WR,188.9,34.0
+77,Tony Pollard,TEN,RB,208.2,37.5
+78,Dak Prescott,DAL,QB,306.2,55.1
+79,Harold Fannin Jr.,CLE,TE,152.7,27.5
+80,Sam LaPorta,DET,TE,148.9,26.8
+81,Rico Dowdle,PIT,RB,207.2,37.3
+82,Chris Godwin Jr.,TB,WR,188.2,33.9
+83,Kyle Pitts Sr.,ATL,TE,149.2,26.9
+84,Jonathon Brooks,CAR,RB,206.2,37.1
+85,Courtland Sutton,DEN,WR,187.6,33.8
+86,J.K. Dobbins,DEN,RB,205.3,37.0
+87,Michael Pittman Jr.,PIT,WR,187.0,33.7
+88,Quentin Johnston,LAC,WR,186.4,33.6
+89,Michael Wilson,ARI,WR,185.8,33.4
+90,Chuba Hubbard,CAR,RB,204.3,36.8
+91,Blake Corum,LAR,RB,203.4,36.6
+92,Brock Purdy,SF,QB,307.5,55.4
+93,George Kittle,SF,TE,150.4,27.1
+94,Alec Pierce,IND,WR,185.2,33.3
+95,Josh Downs,IND,WR,184.6,33.2
+96,Jaxson Dart,NYG,QB,309.8,55.8
+97,Jacory Croskey-Merritt,WAS,RB,202.6,36.5
+98,Wan'Dale Robinson,TEN,WR,184.1,33.1
+99,Bo Nix,DEN,QB,300.6,54.1
+100,Stefon Diggs,WAS,WR,183.6,33.0
+101,RJ Harvey,DEN,RB,201.7,36.3
+102,Patrick Mahomes II,KC,QB,299.1,53.8
+103,Jordan Mason,MIN,RB,200.9,36.2
+104,Jordan Addison,MIN,WR,183.1,33.0
+105,Travis Kelce,KC,TE,144.2,26.0
+106,Kenny Gainwell,TB,RB,200.1,36.0
+107,Jayden Reed,GB,WR,182.6,32.9
+108,Matthew Stafford,LAR,QB,297.8,53.6
+109,Kyle Monangai,CHI,RB,199.4,35.9
+110,Jared Goff,DET,QB,296.6,53.4
+111,Jakobi Meyers,JAC,WR,182.1,32.8
+112,Dalton Kincaid,BUF,TE,142.2,25.6
+113,Makai Lemon,PHI,WR,181.6,32.7
+114,Rachaad White,WAS,RB,198.6,35.7
+115,Aaron Jones Sr.,MIN,RB,197.9,35.6
+116,Dallas Goedert,PHI,TE,146.7,26.4
+117,Isaiah Likely,NYG,TE,138.8,25.0
+118,Baker Mayfield,TB,QB,295.4,53.2
+119,Kyler Murray,MIN,QB,294.3,53.0
+120,Jordan Love,GB,QB,293.3,52.8
+121,Chris Rodriguez Jr.,JAC,RB,197.2,35.5
+122,Mark Andrews,BAL,TE,137.3,24.7
+123,Xavier Worthy,KC,WR,181.1,32.6
+124,Romeo Doubs,NE,WR,180.7,32.5
+125,Tyler Shough,NO,QB,292.4,52.6
+126,Jalen Coker,CAR,WR,180.2,32.4
+127,Matthew Golden,GB,WR,179.8,32.4
+128,Tyler Allgeier,ARI,RB,196.5,35.4
+129,Woody Marks,HOU,RB,195.9,35.3
+130,Jake Ferguson,DAL,TE,135.9,24.5
+131,Khalil Shakir,BUF,WR,179.4,32.3
+132,KC Concepcion,CLE,WR,179.0,32.2
+133,Jordyn Tyson,NO,WR,178.6,32.1
+134,Tyjae Spears,TEN,RB,195.2,35.1
+135,Deebo Samuel Sr.,SF,WR,178.2,32.1
+136,Malik Willis,MIA,QB,291.4,52.5
+137,Juwan Johnson,NO,TE,134.7,24.2
+138,Keaton Mitchell,LAC,RB,194.6,35.0
+139,Tank Bigsby,PHI,RB,194.0,34.9
+140,Sam Darnold,SEA,QB,290.6,52.3
+141,Jonah Coleman,DEN,RB,193.4,34.8
+142,Hunter Henry,NE,TE,133.5,24.0
+143,Zach Charbonnet,SEA,RB,192.8,34.7
+144,De'Zhaun Stribling,SF,WR,177.8,32.0
+145,Rashid Shaheed,SEA,WR,177.4,31.9
+146,Dylan Sampson,CLE,RB,192.2,34.6
+147,C.J. Stroud,HOU,QB,289.7,52.1
+148,Chig Okonkwo,WAS,TE,132.4,23.8
+149,Isiah Pacheco,DET,RB,191.7,34.5
+150,Alvin Kamara,NO,RB,191.1,34.4
+151,Tyrone Tracy Jr.,NYG,RB,190.6,34.3
+152,Dalton Schultz,HOU,TE,131.3,23.6
+153,Cam Ward,TEN,QB,289.0,52.0
+154,Brenton Strange,JAC,TE,130.3,23.5
+155,Daniel Jones,IND,QB,288.2,51.9
+156,MarShawn Lloyd,GB,RB,190.1,34.2
+157,Brian Robinson Jr.,ATL,RB,189.5,34.1
+158,Adonai Mitchell,NYJ,WR,177.0,31.9
+159,Denzel Boston,CLE,WR,176.6,31.8
+160,Braelon Allen,NYJ,RB,189.0,34.0
+161,Tre Tucker,LV,WR,176.3,31.7
+162,Jauan Jennings,MIN,WR,175.9,31.7
+163,Jerry Jeudy,CLE,WR,175.6,31.6
+164,Mike Washington Jr.,LV,RB,188.5,33.9
+165,Ray Davis,BUF,RB,188.1,33.9
+166,Jalen McMillan,TB,WR,175.2,31.5
+167,Tre' Harris,LAC,WR,174.9,31.5
+168,Dontayvion Wicks,PHI,WR,174.6,31.4
+169,AJ Barner,SEA,TE,129.4,23.3
+170,Bryce Young,CAR,QB,287.5,51.8
+171,Terrance Ferguson,LAR,TE,128.5,23.1
+172,Kayshon Boutte,HOU,WR,174.2,31.4
+173,T.J. Hockenson,MIN,TE,127.7,23.0
+174,Emmett Johnson,KC,RB,187.6,33.8
+175,Jalen Nailor,LV,WR,173.9,31.3
+176,Pat Bryant,DEN,WR,173.6,31.2
+177,Omar Cooper Jr.,NYJ,WR,173.3,31.2
+178,Ryan Flournoy,DAL,WR,173.0,31.1
+179,Oronde Gadsden II,LAC,TE,126.9,22.8
+180,Malik Washington,MIA,WR,172.7,31.1
+181,Keenan Allen,IND,WR,172.4,31.0
+182,Kimani Vidal,LAC,RB,187.1,33.7
+183,Calvin Ridley,TEN,WR,172.1,31.0
+184,Jacoby Brissett,ARI,QB,286.8,51.6
+185,Sean Tucker,TB,RB,186.7,33.6
+186,Kenyon Sadiq,NYJ,TE,126.2,22.7
+187,Nicholas Singleton,TEN,RB,186.2,33.5
+189,Tank Dell,HOU,WR,171.8,30.9
+190,Travis Hunter,JAC,WR,171.5,30.9
+191,Gunnar Helm,TEN,TE,125.4,22.6
+192,Jaylin Noel,HOU,WR,171.3,30.8
+196,Jaydon Blue,DAL,RB,185.8,33.4
+197,Pat Freiermuth,PIT,TE,124.8,22.5
+199,Geno Smith,NYJ,QB,286.1,51.5
+201,Aaron Rodgers,PIT,QB,285.5,51.4
+204,Rashod Bateman,BAL,WR,171.0,30.8
+205,Cade Otton,TB,TE,124.1,22.3
+208,Kaytron Allen,WAS,RB,185.4,33.4
+211,Isaac TeSlaa,DET,WR,170.7,30.7
+213,George Holani,SEA,RB,184.9,33.3
+214,Emanuel Wilson,SEA,RB,184.5,33.2
+215,James Conner,ARI,RB,184.1,33.1
+216,Cooper Kupp,SEA,WR,170.5,30.7
+218,Darnell Mooney,NYG,WR,170.2,30.6
+224,Jaylen Wright,MIA,RB,183.7,33.1
+227,Troy Franklin,DEN,WR,169.9,30.6
+228,Germie Bernard,PIT,WR,169.7,30.5
+229,Kaelon Black,SF,RB,183.3,33.0
+232,Zachariah Branch,ATL,WR,169.4,30.5
+233,David Njoku,LAC,TE,123.5,22.2
+236,Fernando Mendoza,LV,QB,284.8,51.3
+237,Devaughn Vele,NO,WR,169.2,30.5
+238,Justice Hill,BAL,RB,182.9,32.9
+239,Evan Engram,DEN,TE,122.9,22.1
+241,Malachi Fields,NYG,WR,168.9,30.4
+244,Jack Bech,LV,WR,168.7,30.4
+245,Ollie Gordon II,MIA,RB,182.6,32.9
+246,Keon Coleman,BUF,WR,168.5,30.3
+248,Demond Claiborne,MIN,RB,182.2,32.8
+249,Samaje Perine,CIN,RB,181.8,32.7
+250,Jordan James,SF,RB,181.4,32.7
